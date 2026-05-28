@@ -7,8 +7,8 @@ import { cn } from "@/lib/utils";
 const inter = Inter({subsets:['latin'],variable:'--font-sans'});
 
 export const metadata: Metadata = {
-  title: "Kanban Todo",
-  description: "Kanban board application",
+  title: "feedme",
+  description: "Claude Code 기반 Spec-Driven 워크플로우를 갖춘 Next.js 16 + React 19 프로젝트 템플릿",
 };
 
 export default function RootLayout({
