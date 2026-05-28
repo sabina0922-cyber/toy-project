@@ -1,6 +1,10 @@
 # Harness Engineering Template
 
-Next.js 16 + React 19 프로젝트 템플릿
+Next.js 16 + React 19 기반의 Claude Code 워크플로우 통합 프로젝트 템플릿입니다.
+
+## 프로젝트 개요
+
+spec-driven 개발 방식(Ideate → Specify → Sketch → Plan → Build → Compound)을 Claude Code 슬래시 커맨드와 함께 실천하기 위한 엔지니어링 템플릿입니다. shadcn/ui 컴포넌트, Tailwind CSS 4, Vitest/Playwright 테스트 환경, ESLint 자동 수정 훅이 사전 구성되어 있습니다.
 
 ## 기술 스택
 
@@ -11,7 +15,7 @@ Next.js 16 + React 19 프로젝트 템플릿
 - **Lint**: ESLint
 - **Package Manager**: Bun
 
-## 시작하기
+## 실행 방법
 
 ```bash
 bun install
